@@ -1,0 +1,41 @@
+# Algorithm – Logic-Based Home Security System
+
+## Step 1: Start
+Start the home security system.
+
+## Step 2: Initialize Knowledge Base
+Create a knowledge base containing propositional symbols and logical rules.
+
+## Step 3: Read Initial Facts
+Collect sensor facts such as:
+- Motion
+- Door status
+- Window status
+- Smoke detection
+- Temperature
+- Day or Night
+- Owner presence
+
+## Step 4: Apply Forward Chaining
+Check all logical rules against the available facts.
+
+## Step 5: Infer New Facts
+If all conditions of a rule are satisfied, generate its conclusion and add it to the knowledge base.
+
+## Step 6: Repeat
+Continue applying rules until no new facts are generated.
+
+## Step 7: Final Decision
+Check whether the ALARM fact exists in the knowledge base.
+
+- If ALARM exists, trigger the alarm.
+- Otherwise, display Home is Safe.
+
+## Step 8: Notification
+If an alarm is triggered, display the notification message.
+
+## Step 9: End
+Display the final results and terminate the program.
+
+## Conclusion
+The forward chaining algorithm successfully processes sensor facts and derives logical conclusions using predefined rules.
